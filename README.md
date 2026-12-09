@@ -160,5 +160,3 @@ The original training dataset is not included in this GitHub package because of 
 ## 5. Acknowledgements and course-use note
 
 This project reuses the model-training and lane-following approach from the existing `part2` work and was implemented with assistance from OpenAI Codex.
-
-The course material's page 13 states that obtaining code from ChatGPT is prohibited and asks students to acknowledge sources of inspiration. If this project is being submitted for course assessment, confirm with the instructor what forms of AI assistance are permitted and disclose assistance accurately according to the course rules.
