@@ -159,4 +159,4 @@ The original training dataset is not included in this GitHub package because of 
 
 ## 5. Acknowledgements and course-use note
 
-This project reuses the model-training and lane-following approach from the existing `part2` work and was implemented with assistance from OpenAI Codex.
+This project reuses the model-training and lane-following approach from the existing `part2` work.
